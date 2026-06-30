@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://worldcup26.ir/$1"
+    }
+  ]
+}
